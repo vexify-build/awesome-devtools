@@ -55,6 +55,7 @@
 | [Tabnine](https://www.tabnine.com) | AI code completion, runs locally | Free/Pro | Privacy-first, 100+ languages |
 | [GitHub Copilot](https://github.com/features/copilot) | AI pair programmer in VS Code, JetBrains | Paid | Best overall DX |
 | [Codeium](https://codeium.com) | Free AI code completion | Free | Good Copilot alternative |
+| [Orkas](https://orkas.ai/agents/product-developer/?source=gh_vexify) | Local-first desktop workspace for repository-aware development and verification | MIT | Coordinate specialist agents and supported coding CLIs |
 | [Replit Agent](https://replit.com) | AI that builds full apps from prompts | Free/Pro | Full app generation |
 | [Devin](https://devin.ai) | Autonomous AI software engineer | Paid | End-to-end task completion |
 | [Cody](https://sourcegraph.com/cody) | AI coding assistant by Sourcegraph | Free/Pro | Context-aware, repo-wide |
