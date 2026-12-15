@@ -182,6 +182,7 @@
 | [New Relic](https://newrelic.com) | Full-stack observability | Free/Pro | Comprehensive |
 | [Checkly](https://www.checklyhq.com) | API & browser synthetic monitoring | Free/Pro | Playwright-based |
 | [StatusPal](https://statuspal.io) | Status page hosting | Free/Pro | Clean, simple |
+| [12happy CLI](https://github.com/12happyhq/12happy-cli) | Checks whether a URL answers from New York, Amsterdam and Tel Aviv | MIT | `npx 12happy check <url>`, no account, JSON and exit codes for CI |
 
 ---
 
