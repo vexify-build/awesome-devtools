@@ -172,6 +172,7 @@
 | [Tempo](https://grafana.com/oss/tempo/) | Distributed tracing backend | AGPL-3 | Integrates with Grafana |
 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | Self-hosted monitoring with web UI | MIT | Beautiful status pages |
 | [Better Uptime](https://betterstack.com/uptime) | Uptime monitoring & on-call | Free/Pro | Great free tier |
+| [IsDownNow](https://isdownnow.com) | Free real-time website/service outage checker with instant HTTP reachability tests | Free | No account required, public status reports |
 | [Sentry](https://sentry.io) | Error tracking & performance monitoring | Free/Pro | Essential for production |
 | [Glitchtip](https://glitchtip.com) | Open-source Sentry alternative | MIT | Self-hostable error tracking |
 | [Jaeger](https://www.jaegertracing.io) | Distributed tracing | Apache 2 | OpenTelemetry native |
