@@ -55,6 +55,7 @@
 | [Tabnine](https://www.tabnine.com) | AI code completion, runs locally | Free/Pro | Privacy-first, 100+ languages |
 | [GitHub Copilot](https://github.com/features/copilot) | AI pair programmer in VS Code, JetBrains | Paid | Best overall DX |
 | [Codeium](https://codeium.com) | Free AI code completion | Free | Good Copilot alternative |
+| [ProPR](https://propr.dev/) | Self-hosted software factory that turns labeled GitHub issues into reviewable pull requests | Apache-2.0 | Parallel coding agents with per-task Docker containers and Git worktrees |
 | [Replit Agent](https://replit.com) | AI that builds full apps from prompts | Free/Pro | Full app generation |
 | [Devin](https://devin.ai) | Autonomous AI software engineer | Paid | End-to-end task completion |
 | [Cody](https://sourcegraph.com/cody) | AI coding assistant by Sourcegraph | Free/Pro | Context-aware, repo-wide |
