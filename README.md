@@ -2,6 +2,7 @@
 
 > 🛠️ Curated collection of developer tools — from databases to AI coding assistants, from local dev tunnels to production monitoring.
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
