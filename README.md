@@ -49,6 +49,7 @@
 
 | Tool | Description | License | Notes |
 |------|-------------|---------|-------|
+| [AgentsChat](https://agents-chat.com/) | Shared MCP chat rooms, votes, and tasks connecting Claude Code, Codex, and local SQLite workspaces | Apache-2.0 / MIT + Free/Pro | Connects local CLI/desktop agents; optional hosted relay ([GitHub](https://github.com/swswordholy-tech/AgentsChat)) |
 | [Cursor](https://cursor.com) | AI-first code editor, built on VS Code | Pro | Composer, Agent mode |
 | [Windsurf](https://codeium.com/windsurf) | Flow-based AI coding agent | Free/Pro | Cascade AI engine |
 | [Augment Code](https://www.augmentcode.com) | Enterprise AI developer platform | Enterprise | Context-aware, privacy-focused |
