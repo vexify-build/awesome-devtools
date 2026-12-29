@@ -62,6 +62,7 @@
 | [Continue](https://continue.dev) | Open-source AI code assistant for VS Code/IntelliJ | Apache 2 | Self-hostable, extensible |
 | [Aider](https://aider.chat) | Terminal-based AI pair programming | AGPL-3 | Works with any editor |
 | [Copilot Chat (JetBrains)](https://www.jetbrains.com/help/idea/resharper_gpu.html) | AI assistant in JetBrains IDEs | Bundled | Built into IDEA/Rider |
+| [claude-kk](https://github.com/kk43994/claude-kk) | Desktop client that sets up a local Claude Code environment in one click | MIT | Uses your own Anthropic account; no account or API endpoint provided |
 
 ---
 
