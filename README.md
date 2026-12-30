@@ -185,6 +185,7 @@
 | [Checkly](https://www.checklyhq.com) | API & browser synthetic monitoring | Free/Pro | Playwright-based |
 | [StatusPal](https://statuspal.io) | Status page hosting | Free/Pro | Clean, simple |
 | [12happy CLI](https://github.com/12happyhq/12happy-cli) | Checks whether a URL answers from New York, Amsterdam and Tel Aviv | MIT | `npx 12happy check <url>`, no account, JSON and exit codes for CI |
+| [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) | Compares recorded model steps across n8n workflow runs. | MIT | Importable example with fixed inputs. |
 
 ---
 
