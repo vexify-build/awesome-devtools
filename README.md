@@ -306,3 +306,4 @@
 Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a PR.
 
 *Star and watch — this list grows weekly.*
+* [Feedvote](https://feedvote.app) - Developer-first customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
